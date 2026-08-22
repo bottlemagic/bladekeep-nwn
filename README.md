@@ -46,6 +46,3 @@ If you are Medar, an original BladeKeep administrator/contributor, an original a
 
 > **The goal of this project is preservation of the history, not ownership of it.**
 
-## Preservation master
-
-This public repository is not the complete evidentiary archive. Keep the full preservation package separately. The master contains untouched recovered files, the recovery manifest and restoration/build material that were intentionally omitted from the public GitHub mirror.
