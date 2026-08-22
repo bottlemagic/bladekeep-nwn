@@ -12,8 +12,6 @@ A static, non-commercial preservation/restoration of the recovered `bladekeep.co
 
 The site is intentionally plain static HTML/CSS/JavaScript. There is no framework, package manager, database or build step.
 
-For a local preview, run `serve-local.bat` on Windows or `./serve-local.sh` on macOS/Linux, then open `http://localhost:8000/`.
-
 ## GitHub Pages
 
 This repository is already arranged with the website at the repository root. In GitHub:
