@@ -2,6 +2,20 @@
 <head>
 <title>The Original Neverwinter Nights 1991-1997</title>
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<script>
+// Preservation bridge: allow the modern archive to open a safe local page
+// inside this recovered frameset without relying on the retired web host.
+window.addEventListener("load", function () {
+  var requestedPage = window.location.search.slice(1);
+  if (!requestedPage) return;
+  try { requestedPage = decodeURIComponent(requestedPage); } catch (error) {}
+  if (requestedPage.indexOf("..") !== -1 ||
+      requestedPage.indexOf(":") !== -1 ||
+      requestedPage.charAt(0) === "/" ||
+      requestedPage.indexOf("\\") !== -1) return;
+  if (window.frames.main) window.frames.main.location.replace(requestedPage);
+});
+</script>
 </head>
 <frameset border="0" frameborder="NO" framespacing="0" rows="120,*">
 <frameset border="0" frameborder="NO" framespacing="0" rows="18,*">
