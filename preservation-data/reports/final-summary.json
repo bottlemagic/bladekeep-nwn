@@ -1,0 +1,17 @@
+{
+  "source_queue_urls": 925,
+  "source_manifest_recovered": 924,
+  "source_manifest_failed": 1,
+  "unique_recovered_paths": 498,
+  "physical_archive_files": 498,
+  "screenshots": 186,
+  "screenshot_missing": 0,
+  "newsletter_text_files": 115,
+  "goh_magazine_pages": 16,
+  "area_pages": 22,
+  "publish_internal_refs_checked": 17355,
+  "publish_missing_local_refs": 0,
+  "generated_utc": "2026-08-22T04:27:42.990479+00:00",
+  "legacy_pages_with_modern_archive_bridge": 82,
+  "screenshot_viewer": "integer-scale auto-fit with 1x-8x zoom controls"
+}

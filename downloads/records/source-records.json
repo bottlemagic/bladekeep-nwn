@@ -1,0 +1,19 @@
+{
+  "NWNOffline.zip": {
+    "original_path": "nwn/NWNOffline.zip",
+    "size_bytes": 720163,
+    "sha256": "8827a92544224e806b5e69a99904afb39bc9d25c1a2e86e1e0c9360cf4694e68",
+    "public_mirror_policy": "Metadata only; not redistributed by this GitHub Pages mirror.",
+    "finding_aids": [
+      "https://archive.org/search?query=%22Neverwinter+Nights+Offline%22",
+      "https://wiki.goldbox.games/index.php/Neverwinter_Nights"
+    ]
+  },
+  "moslo.exe": {
+    "original_path": "nwn/moslo.exe",
+    "size_bytes": 5342,
+    "sha256": "5dfc87df75a4b07299692337ce349032532e40c40a7b2ebbc71d9080c7627b8d",
+    "public_mirror_policy": "Metadata only; use the author's current distribution instead.",
+    "official_source": "https://hpaa.com/moslo/basic.asp"
+  }
+}

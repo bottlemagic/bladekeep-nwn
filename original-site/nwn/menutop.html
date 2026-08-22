@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Random NWN'er</title>
+<link rel="stylesheet" href="nwn.css">
+<style>
+html,body{margin:0;padding:0;background:#555;text-align:center;overflow:hidden}
+#randomNwner{display:block;margin:3px auto 0;width:50px;height:50px;image-rendering:pixelated}
+</style>
+</head>
+<body>
+<font face="Forgotten World Classic, Arial" size="3" color="#00FFFF">Random NWN'er!</font><br>
+<a href="#" id="randomNwnerLink" title="Click the image to load another NWN'er">
+<img id="randomNwner" width="50" height="50" border="0" alt="Random recovered NWN player icon">
+</a>
+<script>
+(function() {
+  'use strict';
+  const icons = ["alric_inge.gif", "ar1stia.gif", "azagthoth.gif", "beelzebul.gif", "c0bweb.gif", "c0ldchill.gif", "culdraug.gif", "darkuth.gif", "fachion.gif", "handler1.gif", "hellhammer.gif", "itbskorp.gif", "killum.gif", "ldyspawn.gif", "malhavok.gif", "mechalita.gif", "natasha666.gif", "sinestra.gif", "sirrellik.gif", "toramarth.gif", "trollsbane.gif", "xylot.gif"];
+  const image = document.getElementById('randomNwner');
+  const link = document.getElementById('randomNwnerLink');
+  const frameKey = window.name || ('nwn-frame-' + Math.random());
+
+  function randomIndex(max) {
+    if (window.crypto && window.crypto.getRandomValues) {
+      const n = new Uint32Array(1);
+      window.crypto.getRandomValues(n);
+      return n[0] % max;
+    }
+    return Math.floor(Math.random() * max);
+  }
+
+  function sharedState() {
+    try {
+      if (!parent.__bladekeepRandomNwners) parent.__bladekeepRandomNwners = {};
+      return parent.__bladekeepRandomNwners;
+    } catch (e) {
+      return window.__bladekeepRandomNwners || (window.__bladekeepRandomNwners = {});
+    }
+  }
+
+  function pickIcon() {
+    const state = sharedState();
+    const current = state[frameKey];
+    const usedElsewhere = Object.keys(state)
+      .filter(function(k) { return k !== frameKey; })
+      .map(function(k) { return state[k]; });
+
+    let choices = icons.filter(function(icon) {
+      return icon !== current && usedElsewhere.indexOf(icon) === -1;
+    });
+    if (!choices.length) choices = icons.filter(function(icon) { return icon !== current; });
+    if (!choices.length) choices = icons.slice();
+
+    const selected = choices[randomIndex(choices.length)];
+    state[frameKey] = selected;
+    image.src = 'icons/' + selected;
+    image.alt = "Random NWN'er: " + selected.replace(/\.gif$/i, '');
+    link.title = "Random NWN'er: " + selected.replace(/\.gif$/i, '') + ' - click for another';
+  }
+
+  link.addEventListener('click', function(event) {
+    event.preventDefault();
+    pickIcon();
+  });
+
+  pickIcon();
+})();
+</script>
+</body>
+</html>

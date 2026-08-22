@@ -1,0 +1,11 @@
+{
+  "queue_objects": 925,
+  "recovered": 924,
+  "failed": 1,
+  "attempted_this_run": 41,
+  "recovered_this_run": 40,
+  "failed_this_run": 1,
+  "hard_timeout_seconds": 25,
+  "capture_fallbacks": 4,
+  "generated_at_local": "2026-08-21 21:39:11"
+}
