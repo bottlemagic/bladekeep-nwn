@@ -3,17 +3,23 @@
 <title>The Original Neverwinter Nights 1991-1997</title>
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <script>
-// Preservation bridge: allow the modern archive to open a safe local page
+// Preservation bridge: allow the modern archive to open a safe local HTML page
 // inside this recovered frameset without relying on the retired web host.
 window.addEventListener("load", function () {
   var requestedPage = window.location.search.slice(1);
   if (!requestedPage) return;
   try { requestedPage = decodeURIComponent(requestedPage); } catch (error) {}
-  if (requestedPage.indexOf("..") !== -1 ||
-      requestedPage.indexOf(":") !== -1 ||
-      requestedPage.charAt(0) === "/" ||
-      requestedPage.indexOf("\\") !== -1) return;
-  if (window.frames.main) window.frames.main.location.replace(requestedPage);
+  if (requestedPage !== requestedPage.trim() || /%[0-9a-f]{2}/i.test(requestedPage)) return;
+
+  var archiveRoot = new URL(".", window.location.href);
+  var requestedUrl;
+  try { requestedUrl = new URL(requestedPage, archiveRoot); } catch (error) { return; }
+
+  if (requestedUrl.origin !== archiveRoot.origin ||
+      requestedUrl.pathname.indexOf(archiveRoot.pathname) !== 0 ||
+      !/\.html?$/i.test(requestedUrl.pathname)) return;
+
+  if (window.frames.main) window.frames.main.location.replace(requestedUrl.href);
 });
 </script>
 </head>
