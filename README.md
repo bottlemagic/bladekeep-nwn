@@ -14,14 +14,6 @@ The site is intentionally plain static HTML/CSS/JavaScript. There is no framewor
 
 ## GitHub Pages
 
-This repository is already arranged with the website at the repository root. In GitHub:
-
-1. Push these files to the repository's default branch.
-2. Open **Settings → Pages**.
-3. Choose **Deploy from a branch**.
-4. Select the default branch and **/(root)**.
-5. Save.
-
 The included `.nojekyll` file is intentional. It prevents Jekyll processing from interfering with historical paths and underscore-prefixed archive material.
 
 All public-site navigation is relative so the archive works as either a user site (`name.github.io`) or project site (`name.github.io/repository/`).
