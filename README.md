@@ -28,6 +28,12 @@ The included `.nojekyll` file is intentional. It prevents Jekyll processing from
 
 All public-site navigation is relative so the archive works as either a user site (`name.github.io`) or project site (`name.github.io/repository/`).
 
+## Guestbook
+
+The modern `guestbook/` page preserves links to all 131 recovered historical entries and embeds the living guestbook through [giscus](https://giscus.app). New entries are stored as replies to repository Discussion #1, **Welcome to the restored BladeKeep Guestbook**, in the Guestbook category.
+
+The giscus configuration is kept in `assets/guestbook.js`. It uses the repository’s stable GraphQL ID and maps directly to Discussion #1 so the welcome message remains the permanent opening entry.
+
 ## Public binary policy
 
 This GitHub Pages release intentionally **does not redistribute** the recovered `NWNOffline.zip` or `moslo.exe` binaries. The Downloads section retains filenames, sizes, SHA-256 hashes and external finding aids. The complete recovered copies remain part of the separately kept preservation master.
